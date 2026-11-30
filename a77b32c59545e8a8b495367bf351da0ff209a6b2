@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22d5d663_d950173c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33843
+      },
+      "writtenOn": "2026-11-30T14:45:44Z",
+      "side": 1,
+      "message": "Should be safe to keep only vpu35_4v.mbn for VPU?",
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
