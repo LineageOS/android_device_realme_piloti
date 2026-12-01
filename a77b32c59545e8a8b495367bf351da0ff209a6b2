@@ -16,6 +16,75 @@
       "message": "Should be safe to keep only vpu35_4v.mbn for VPU?",
       "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62e484d0_3241a393",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1495,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T10:26:49Z",
+      "side": 1,
+      "message": "Can probably remove these as well, like I did on dodge and erhai.",
+      "range": {
+        "startLine": 1493,
+        "startChar": 0,
+        "endLine": 1495,
+        "endChar": 32
+      },
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "18fe98c1_323d6228",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1500,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T10:26:49Z",
+      "side": 1,
+      "message": "Also this one.",
+      "range": {
+        "startLine": 1500,
+        "startChar": 0,
+        "endLine": 1500,
+        "endChar": 32
+      },
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f15b0a21_e9ce5eab",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1766,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-01T10:26:49Z",
+      "side": 1,
+      "message": "Keep only this one.",
+      "range": {
+        "startLine": 1766,
+        "startChar": 0,
+        "endLine": 1766,
+        "endChar": 28
+      },
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
