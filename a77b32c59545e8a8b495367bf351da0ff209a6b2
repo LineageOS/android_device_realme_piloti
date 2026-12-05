@@ -41,6 +41,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0854c9d2_e09d8fec",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1495,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-05T08:08:47Z",
+      "side": 1,
+      "message": "Those are for pineapple\n\nkernel/oneplus/sm8750-modules/qcom/opensource/graphics-kernel/adreno-gpulist.h:2492\n\n```\n$ ag qcom,adreno-gpu-gen7-9-0\nqcom/graphics/gpu/pineapple-gpu.dtsi\n33:     compatible \u003d \"qcom,adreno-gpu-gen7-9-0\", \"qcom,kgsl-3d0\";\n```",
+      "parentUuid": "62e484d0_3241a393",
+      "range": {
+        "startLine": 1493,
+        "startChar": 0,
+        "endLine": 1495,
+        "endChar": 32
+      },
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "18fe98c1_323d6228",
@@ -64,6 +88,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d6f040db_414e2dd5",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1500,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-05T08:08:47Z",
+      "side": 1,
+      "message": "ditto",
+      "parentUuid": "18fe98c1_323d6228",
+      "range": {
+        "startLine": 1500,
+        "startChar": 0,
+        "endLine": 1500,
+        "endChar": 32
+      },
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f15b0a21_e9ce5eab",
@@ -77,6 +125,30 @@
       "writtenOn": "2026-12-01T10:26:49Z",
       "side": 1,
       "message": "Keep only this one.",
+      "range": {
+        "startLine": 1766,
+        "startChar": 0,
+        "endLine": 1766,
+        "endChar": 28
+      },
+      "revId": "a77b32c59545e8a8b495367bf351da0ff209a6b2",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7eeafcea_73127839",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 6
+      },
+      "lineNbr": 1766,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-05T08:08:47Z",
+      "side": 1,
+      "message": "vpu33_4v is for pineapple\n\n```\n$ ag vpu33_4v\nqcom/opensource/video-driver/driver/platform/pineapple/src/msm_vidc_pineapple.c\n2932:   .fwname \u003d \"vpu33_4v\",\n```",
+      "parentUuid": "f15b0a21_e9ce5eab",
       "range": {
         "startLine": 1766,
         "startChar": 0,
