@@ -19,7 +19,6 @@ oplus_sec.img;AB
 oplusstanvbk.img;AB
 pdp.img;AB
 pdp_cdb.img;AB
-pvmfw.img;AB
 qupfw.img;AB
 shrm.img;AB
 soccp_dcd.img;AB
