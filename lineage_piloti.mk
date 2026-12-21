@@ -22,8 +22,8 @@ PRODUCT_MODEL := RMX5090
 PRODUCT_GMS_CLIENTID_BASE := android-realme
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi-user 16 BP2A.250605.015 1786355200789 release-keys" \
-    BuildFingerprint=realme/RMX5090/RE602CL1:16/BP2A.250605.015/V.2a20db9-4fb4f0-520e61:user/release-keys \
+    BuildDesc="qssi-user 17 CP2A.260605.016 1796653799977 release-keys" \
+    BuildFingerprint=realme/RMX5090/RE602CL1:17/CP2A.260605.016/V.4a5315c-22e06ee-22e06f7:user/release-keys \
     DeviceName=RE602CL1 \
     DeviceProduct=RMX5090 \
     SystemDevice=RE602CL1 \

@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from realme GT7 Pro Racing Edition (RMX5090_16.0.10.500(CN01)).
+## are from realme GT7 Pro Racing Edition (RMX5090_17.0.2.300(CN01)).
 
 # ACDB
 odm/etc/acdbdata/acdb_cal.acdb:vendor/etc/acdbdata/sun_mtp/acdb_cal.acdb
@@ -134,8 +134,53 @@ odm/etc/camera/ancsegbase/model.data
 odm/etc/camera/asd/class.dlc
 odm/etc/camera/asd/class_fullfov.dlc
 odm/etc/camera/asd/detect.dlc
+odm/etc/camera/basictone/lmt/BaseLut
+odm/etc/camera/basictone/lmt/CWCM16Lut0
+odm/etc/camera/basictone/lmt/CWCM16Lut1
+odm/etc/camera/basictone/lmt/CWCM16Lut2
+odm/etc/camera/basictone/lmt/CWCM16Lut3
+odm/etc/camera/basictone/lmt/CWCM16Lut4
+odm/etc/camera/basictone/lmt/CWCM16Lut5
+odm/etc/camera/basictone/lmt/CWCM16Lut6
+odm/etc/camera/basictone/lmt/CWCM16Lut7
+odm/etc/camera/basictone/lmt/CWCM16Lut8
+odm/etc/camera/basictone/lmt/CWCM32Lut0
+odm/etc/camera/basictone/lmt/CWCM32Lut1
+odm/etc/camera/basictone/lmt/CWCM32Lut2
+odm/etc/camera/basictone/lmt/CWCM32Lut3
+odm/etc/camera/basictone/lmt/CWCM32Lut4
+odm/etc/camera/basictone/lmt/CWCM32Lut5
+odm/etc/camera/basictone/lmt/CWCM32Lut6
+odm/etc/camera/basictone/lmt/CWCM32Lut7
+odm/etc/camera/basictone/lmt/CWCM32Lut8
 odm/etc/camera/basictone/lmt/LMTLut0
 odm/etc/camera/basictone/lmt/LMTLut1
+odm/etc/camera/basictone/lmt/LMTLut2
+odm/etc/camera/basictone/lmt/LMTLut3
+odm/etc/camera/basictone/lmt/LMTLut4
+odm/etc/camera/basictone/lmt/LMTLut5
+odm/etc/camera/basictone/lmt/LMTPhotoLut0
+odm/etc/camera/basictone/lmt/LMTPhotoLut1
+odm/etc/camera/basictone/lmt/LMTPhotoLut2
+odm/etc/camera/basictone/lmt/LMTPhotoLut3
+odm/etc/camera/basictone/lmt/SC16Lut0
+odm/etc/camera/basictone/lmt/SC16Lut1
+odm/etc/camera/basictone/lmt/SC16Lut2
+odm/etc/camera/basictone/lmt/SC16Lut3
+odm/etc/camera/basictone/lmt/SC16Lut4
+odm/etc/camera/basictone/lmt/SC16Lut5
+odm/etc/camera/basictone/lmt/SC16Lut6
+odm/etc/camera/basictone/lmt/SC16Lut7
+odm/etc/camera/basictone/lmt/SC16Lut8
+odm/etc/camera/basictone/lmt/SC32Lut0
+odm/etc/camera/basictone/lmt/SC32Lut1
+odm/etc/camera/basictone/lmt/SC32Lut2
+odm/etc/camera/basictone/lmt/SC32Lut3
+odm/etc/camera/basictone/lmt/SC32Lut4
+odm/etc/camera/basictone/lmt/SC32Lut5
+odm/etc/camera/basictone/lmt/SC32Lut6
+odm/etc/camera/basictone/lmt/SC32Lut7
+odm/etc/camera/basictone/lmt/SC32Lut8
 odm/etc/camera/basictone/lmt/SCLut0
 odm/etc/camera/basictone/lmt/SCLut1
 odm/etc/camera/basictone/lmt/SCLut2
@@ -149,9 +194,31 @@ odm/etc/camera/basictone/odt/ODT_Dolby
 odm/etc/camera/basictone/odt/ODT_Photo
 odm/etc/camera/basictone/odt/ODT_Pre
 odm/etc/camera/basictone/odt/ODT_Video
+odm/etc/camera/basictone/palette/HDR/SC16Lut0
+odm/etc/camera/basictone/palette/HDR/SC16Lut1
+odm/etc/camera/basictone/palette/HDR/SC16Lut2
+odm/etc/camera/basictone/palette/HDR/SC16Lut3
+odm/etc/camera/basictone/palette/HDR/SC16Lut4
+odm/etc/camera/basictone/palette/HDR/SC16Lut5
+odm/etc/camera/basictone/palette/HDR/SC16Lut6
+odm/etc/camera/basictone/palette/HDR/SC16Lut7
+odm/etc/camera/basictone/palette/HDR/SC16Lut8
+odm/etc/camera/basictone/palette/SDR/SC16Lut0
+odm/etc/camera/basictone/palette/SDR/SC16Lut1
+odm/etc/camera/basictone/palette/SDR/SC16Lut2
+odm/etc/camera/basictone/palette/SDR/SC16Lut3
+odm/etc/camera/basictone/palette/SDR/SC16Lut4
+odm/etc/camera/basictone/palette/SDR/SC16Lut5
+odm/etc/camera/basictone/palette/SDR/SC16Lut6
+odm/etc/camera/basictone/palette/SDR/SC16Lut7
+odm/etc/camera/basictone/palette/SDR/SC16Lut8
 odm/etc/camera/basictone/setting/Ditherout
 odm/etc/camera/basictone/setting/FromXml
 odm/etc/camera/basictone/setting/SimTool.ini
+odm/etc/camera/basictone/setting/SimTool_Palette_Photo_Night.ini
+odm/etc/camera/basictone/setting/SimTool_Palette_Photo_Normal.ini
+odm/etc/camera/basictone/setting/SimTool_Palette_Photo_Portrait.ini
+odm/etc/camera/basictone/setting/SimTool_Preview_Palette_Normal.ini
 odm/etc/camera/basictone/setting_dolby/Ditherout
 odm/etc/camera/basictone/setting_dolby/FromXml
 odm/etc/camera/basictone/setting_dolby/SimTool.ini
@@ -597,6 +664,19 @@ odm/etc/camera/meishe_lut/White.cube.rgb.bin
 odm/etc/camera/meishe_lut/Winterfell.cube.rgb.bin
 odm/etc/camera/meishe_lut/black_gold.bin
 odm/etc/camera/meishe_lut/blackandwhite.cube.rgb.bin
+odm/etc/camera/meishe_lut/blackandwhite_0.cube.rgb.bin
+odm/etc/camera/meishe_lut/blackandwhite_1.cube.rgb.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_hdr_master.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_hdr_master_0.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_hdr_master_1.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_hdr_normal.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_hdr_normal_0.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_hdr_normal_1.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_master.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_normal.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_sdr.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_sdr_0.bin
+odm/etc/camera/meishe_lut/blackandwhite_HC_sdr_1.bin
 odm/etc/camera/meishe_lut/bright_coloured.bin
 odm/etc/camera/meishe_lut/ceremony.rgba.bin
 odm/etc/camera/meishe_lut/city.cube.rgb.bin
@@ -631,6 +711,7 @@ odm/etc/camera/meishe_lut/gt-mountainous.cube.rgb.bin
 odm/etc/camera/meishe_lut/gt-old-times.cube.rgb.bin
 odm/etc/camera/meishe_lut/gt-quietly-ele.cube.rgb.bin
 odm/etc/camera/meishe_lut/gt-steaming.cube.rgb.bin
+odm/etc/camera/meishe_lut/hu_po.bin
 odm/etc/camera/meishe_lut/interstellar_space.bin
 odm/etc/camera/meishe_lut/island.cube.rgb.bin
 odm/etc/camera/meishe_lut/jw_sun.CUBE.rgb.bin
@@ -639,6 +720,8 @@ odm/etc/camera/meishe_lut/jzk-movie.cube.rgb.bin
 odm/etc/camera/meishe_lut/kodak.cube.rgb.bin
 odm/etc/camera/meishe_lut/meicam.child.bin
 odm/etc/camera/meishe_lut/mono.cube.rgb.bin
+odm/etc/camera/meishe_lut/mono_0.cube.rgb.bin
+odm/etc/camera/meishe_lut/mono_1.cube.rgb.bin
 odm/etc/camera/meishe_lut/morandi.cube.rgb.bin
 odm/etc/camera/meishe_lut/morning.dream.cube.rgb.bin
 odm/etc/camera/meishe_lut/mountains.cube.rgb.bin
@@ -651,6 +734,15 @@ odm/etc/camera/meishe_lut/oplus-nightcity.cube.rgb.bin
 odm/etc/camera/meishe_lut/oplus-yellow-blue.cube.rgb.bin
 odm/etc/camera/meishe_lut/p4_1.cube.rgb.bin
 odm/etc/camera/meishe_lut/p4_3.cube.rgb.bin
+odm/etc/camera/meishe_lut/portra400_hdr_master_a_1.bin
+odm/etc/camera/meishe_lut/portra400_hdr_master_d_1.bin
+odm/etc/camera/meishe_lut/portra400_hdr_normal_a_1.bin
+odm/etc/camera/meishe_lut/portra400_hdr_normal_d_1.bin
+odm/etc/camera/meishe_lut/portra400_master.bin
+odm/etc/camera/meishe_lut/portra400_normal.bin
+odm/etc/camera/meishe_lut/portra400_sdr_gen_a_1.bin
+odm/etc/camera/meishe_lut/portra400_sdr_gen_d_1.bin
+odm/etc/camera/meishe_lut/qing_tou.bin
 odm/etc/camera/meishe_lut/rJ5g5vPWG
 odm/etc/camera/meishe_lut/red-red.cube.rgb.bin
 odm/etc/camera/meishe_lut/sky-blue.cube.rgb.bin
@@ -964,6 +1056,7 @@ odm/lib64/libmvgcommon.so
 odm/lib64/libmvgfusion.so
 odm/lib64/libocce3a.so
 odm/lib64/libocompression.so
+odm/lib64/liboplus_lightsensorprovider.so
 odm/lib64/liboplusdfx.so
 odm/lib64/libopluspdparam.so
 odm/lib64/liboutils.so
@@ -1239,6 +1332,7 @@ vendor/lib64/com.qti.qseeaon.so
 vendor/lib64/com.qti.qseeutils.so
 vendor/lib64/com.qti.settings.sm8750.so
 vendor/lib64/com.qti.stats.common.so
+vendor/lib64/com.qti.stats.sotr.so
 vendor/lib64/com.qualcomm.mcx.distortionmapper.so
 vendor/lib64/com.qualcomm.mcx.linearmapper.so
 vendor/lib64/com.qualcomm.mcx.nonlinearmapper.so
@@ -1280,6 +1374,7 @@ vendor/lib64/libchinodehmeutils.so
 vendor/lib64/libcom.qti.chinodeutils.so
 vendor/lib64/libcommonchiutils.so
 vendor/lib64/libdepthcomputation.so
+vendor/lib64/libdscaalgo.so
 vendor/lib64/libhdr10plus.so
 vendor/lib64/libhdr_stub.so
 vendor/lib64/libhme.so
@@ -1384,7 +1479,6 @@ vendor/firmware/CAMERA_ICP_170.elf
 
 # Charger firmware
 odm/firmware/fastchg/24620/charging_hyper_mode_config.txt
-odm/firmware/fastchg/24620/silicon_p_x24_single_charging_hyper_mode_config.txt
 odm/firmware/fastchg/bms_heating_config.txt
 odm/firmware/fastchg/charging_thermal_config_default.txt
 odm/firmware/fastchg/silicon_p_x24_batt_dchg_ctrl_config_table.txt
@@ -1652,6 +1746,7 @@ odm/etc/vibrator/809/def/effect_343.bin
 odm/etc/vibrator/809/def/effect_344.bin
 odm/etc/vibrator/809/def/effect_345.bin
 odm/etc/vibrator/809/def/effect_346.bin
+odm/etc/vibrator/809/def/effect_362.bin
 odm/etc/vibrator/809/def/effect_363.bin
 odm/etc/vibrator/809/def/effect_364.bin
 odm/etc/vibrator/809/def/effect_371.bin
